@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this audit suite or corrected benchmarks in your research, please cite it as below."
+type: dataset
+title: "Agent Memory Benchmark Audit & Corrected Suite"
+authors:
+  - family-names: "Zhu"
+    given-names: "Xiangju"
+    affiliation: "The University of Hong Kong"
+    website: "https://xiangjuzhu.com"
+repository-code: "https://github.com/zxj0302/agent-memory-benchmark-audit"
+license: MIT
+date-released: "2026-11-20"
+keywords:
+  - "agent-memory"
+  - "llm-agents"
+  - "benchmark-audit"
+  - "evaluation"
+  - "locomo"
+  - "longmemeval"
